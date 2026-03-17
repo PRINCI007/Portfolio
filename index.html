@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .card-reader {
+            background-color: #f0f0f0;
+            border-radius: 10px;
+            padding: 20px;
+            max-width: 600px;
+            margin: 20px auto;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+
+        }
+       
+        #welcome-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* Faded Lavender Background */
+  background-color: #E6E6FA; 
+  /* Dark Lavender Text */
+  color: #483D8B; 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  transition: opacity 0.6s ease-in-out;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#welcome-overlay h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+/* Styled Button to match the theme */
+#welcome-overlay button {
+  padding: 10px 25px;
+  font-size: 1rem;
+  background-color: #483D8B;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+#welcome-overlay button:hover {
+  transform: scale(1.05);
+  background-color: #5F56A0;
+}
+
+    </style>
+
+</head>
+<body>
+    <div id="welcome-overlay" >
+  <h1>Welcome to my Portfolio</h1>
+  <button onclick="enterSite()">Enter Portfolio</button>
+</div>
+
+    <div class="card-reader">
+    <h1>Welcome to my portfolio!</h1>
+     <img src="PS.png" alt="Placeholder Image" style="border-radius: 50%; width: 200px; height: 200px;">
+     <h3> Princi Sharma</h3>
+     <p>Phone No.: 7302837029</p>
+     <p> E-mail address: sharmaprinci591@gmail.com<br>
+    LinkedIn: <a href="https://www.linkedin.com/in/princi-sharma-4269aa340/">LinkedIn Profile</a></p>
+     <h3 style="margin-bottom: 4px;">About Me</h3>
+     <p>
+        I am an enthusiastic and dedicated professional with a strong background in Education Technology and e-commerce, particularly in developing innovative LMS projects and launching a successful scented candles site. My passion for creating engaging learning experiences and unique products drives my desire to join your team. I am eager to contribute my skills and creativity to help elevate your projects and achieve outstanding results together.</p>
+        <h3>Projects</h3>
+        <a href="https://delicate-croquembouche-197d9f.netlify.app">E-commerce website:Scented candles</a><br>
+        <a href="https://github.com/PRINCI007/StudentGradeTracker.git">Student Grade Tracker</a><br>
+    
+        <h3 style="margin-bottom: 4px;">Education</h3>
+        <a href="Master.html">Master of Computer Application</a><br>
+            <a href="Bachelor.html">Bachelor of Computer Application</a><br>    
+                     
+        <h3 style="margin-bottom: 4px;">Technical Skills</h3>
+        HTML/CSS<br>
+        JavaScript<br>
+        Java<br>
+        Database Management<br>
+        AI tools and applications<br>
+        Designing tools i.e. canva <br>
+        
+        <h3 style="margin-bottom: 4px;">Soft Skills</h3>
+        Communication<br>
+        Teamwork<br>
+        Problem Solving<br>
+        Time Management<br>
+    
+        <h3>Experience</h3>
+         <p><h4 style="margin-bottom: 4px;">1. Internship</h4>
+       I have completed an internship at Teach to India Company, where I worked on maintaning the LMS and Data Development.
+            During my internship, I gained hands-on experience in the handling the server side technology and providing the solutions to certain problems.
+<h4 style="margin-bottom: 4px;">2. SIH-2024</h4>
+I have participated in the Smart India Hackathon 2024, where I worked on a team to develop a solution for a real-world problem.
+    This experience allowed me to apply my technical skills and collaborate with other talented individuals to create an innovative solution.
+<h4 style="margin-bottom: 4px;">3. Blood Donation Management System</h4>
+In the team of two ,We worked on developing a web-based application to streamline the process of managing blood donations and recipient requests.</p>
+
+    <h3 style="margin-bottom: 4px;">Additional Information</h3>
+Date of Birth: 17th Feb 2004<br>
+Gender: Female<br>
+Languages: English, Hindi<br>
+Nationality: Indian<br>
+<pre>
+
+
+
+
+</pre>
+<p> Made with 💛 by PRINCI SHARMA</p>
+</div>
+<script>
+  function enterSite() {
+    const overlay = document.getElementById('welcome-overlay');
+    overlay.style.opacity = '0';
+    setTimeout(() => {
+      overlay.style.display = 'none';
+    }, 500); // Matches the CSS transition time
+  }
+</script>
+
+
+</body>
+</html>
